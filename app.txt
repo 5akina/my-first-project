@@ -1,3 +1,9 @@
+<<<<<<< HEAD
 Hello from main
 main branch change
 Feature branch change
+=======
+
+main branch change
+feature branch change
+>>>>>>> 9cece65 (next)
